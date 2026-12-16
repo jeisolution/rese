@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.firebase/
+.vercel/
+node_modules/
+firebase-debug*.log
+*firebase-adminsdk*.json
