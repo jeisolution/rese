@@ -44,6 +44,6 @@ button:disabled { opacity: .55; cursor: default; }
   .hero, form, .grid { grid-template-columns: 1fr; }
   .hero img { height: 190px; }
   nav { gap: 12px; font-size: 13px; }
-  .bar { gap: 8px; }
+  .bar { gap: 8px 16px; flex-wrap: wrap; padding-block: 12px; }
   form { gap: 14px; }
 }
